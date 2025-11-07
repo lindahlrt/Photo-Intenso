@@ -1,0 +1,271 @@
+:root {
+    --bg-color-principal:#f78a76; /*fond corail*/
+    --bg-color-secondary:#25a2c3; 
+    --text-bg-dark:#fff;
+    --font-logo:'Pacifico';
+    --font-text:'Open Sans';
+    --font-title-button:'Montserrat';
+    --text-color-link: #f78a76;
+}
+/* pacifico-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Pacifico';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/pacifico-v23-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* open-sans-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/open-sans-v44-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* montserrat-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/montserrat-v31-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* reset des marges dans html */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.button {
+    background-color: var(--bg-color-principal);
+    color: var(--text-bg-dark);
+    padding: 8px 24px;
+    font-size: 0.8rem;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    font-family: var(--font-title-button);
+}
+
+body {
+    font-family: var(--font-text);
+    font-size: 18px;
+}
+
+/* ============= header ============ */
+#banner {
+    text-align: center;
+    padding: 40px;
+}
+
+#logo a {
+    font-family: var(--font-logo);
+    color: var(--text-color-link);
+    font-size: 2.5rem;
+}
+
+#navbar ul {
+    display: flex;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+#navbar ul li {
+    margin: 32px 16px 0;
+}
+
+#navbar ul li a {
+    color: black;
+}
+
+#navbar ul li a:hover,
+#navbar ul li a.choice {
+    color: var(--text-color-link);
+}
+
+/* ================ welcome ============== */
+#welcome {
+    background-image: url(images/paysage.jpg);
+    height: 450px;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#welcome h1 {
+    color: var(--text-color-link);
+    text-shadow: 2px 2px 2px #a15143;
+}
+
+#welcome p{
+    width: 60%;
+    color: var(--text-bg-dark);
+    padding: 8px 24px;
+    margin: 24px;
+    background-color: rgba(0, 0, 0, 0.384);
+}
+
+/* =============== cats ============*/
+
+#cats {
+    margin-top: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#cats .column {
+    width: 28%;
+}
+
+#cats .column h3 {
+    color: var(--bg-color-secondary);
+    font-family: var(--font-title-button);
+    margin-bottom: 8px;
+}
+
+#cats .column p {
+    color: rgb(87, 87, 87);
+    margin-bottom: 24px;
+    font-size: 0.8rem;
+}
+
+#cats .column:first-child {
+    text-align: right;
+}
+
+#cats .column img {
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    width: 100%;
+}
+
+/* =============== cta ============= */
+
+#cta {
+    background-color: var(--bg-color-principal);
+    color: var(--text-bg-dark);
+    height: 350px;
+    margin: 48px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#cta h2 {
+    font-family: var(--font-title-button);
+    font-weight: bold;
+}
+
+#cta p {
+    text-align: center;
+    width: 30%;
+    padding: 8px 24px;
+    margin: 24px;
+    font-style: italic;
+    font-size: 0.8rem;
+}
+
+#cta .button {
+    background-color: var(--text-bg-dark);
+    color: var(--text-color-link);
+    font-weight: bold;
+}
+
+/* ============= avant ============= */
+#avant {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 48px;
+}
+
+#avant .post img {
+    width: 100%;
+}
+
+#avant .post {
+    width: 28%;
+    border: 1px solid rgba(87, 87, 87, 0.137);
+    padding-bottom: 24px;
+}
+
+#avant .post h3,
+#avant .post p {
+    padding: 16px 16px 0;
+}
+
+#avant .post p {
+    color: rgb(85, 85, 85);
+    font-size: 0.8rem;
+}
+
+#avant .post h3 a {
+    color: var(--bg-color-secondary);
+}
+
+/* ================= footer ================ */
+#foot {
+    background-color: var(--bg-color-secondary);
+    color: var(--text-bg-dark);
+}
+
+#foot #contact {
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #49bbdb85;
+}
+
+#foot #contact h3 {
+    font-family: var(--font-title-button);
+    font-size: 1.5rem;
+}
+
+#foot #contact ul {
+    display: flex;
+    flex-direction: row;
+    margin-top: 48px;
+    gap: 48px;
+}
+
+#foot #contact ul i {
+    font-size: 1.5rem;
+}
+
+#foot #copy {
+    text-align: center;
+    padding: 14px;
+    font-size: 0.8rem;
+}
+
+#foot #copy a {
+    color: var(--text-color-link);
+}
